@@ -1,11 +1,8 @@
 import "./App.css";
+import TodoList from "./features/todos";
 
 function App() {
-  return (
-    <div className="bg-red-500 text-white p-4">
-      <h1>Hello World</h1>
-    </div>
-  );
+  return <TodoList />;
 }
 
 export default App;
