@@ -1,3 +1,4 @@
+import Layout from "../../../components/common/Layout";
 import { useGetTodos } from "../api/useGetTodos";
 
 const TodoList = () => {
@@ -8,11 +9,13 @@ const TodoList = () => {
   if (error) return <div>Error: {error.message}</div>;
 
   return (
-    <div>
-      {data?.map((todo) => (
-        <div key={todo.id}>{todo.title}</div>
-      ))}
-    </div>
+    <Layout developerName="Mahadi" githubUsername="mahadi-nsu">
+      <div>
+        {data?.map((todo) => (
+          <div key={todo.id}>{todo.title}</div>
+        ))}
+      </div>
+    </Layout>
   );
 };
 
