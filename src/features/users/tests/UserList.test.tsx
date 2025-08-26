@@ -2,7 +2,7 @@ import { screen, waitFor } from "@testing-library/react";
 import { http, HttpResponse } from "msw";
 
 import { renderWithProviders } from "../../../../tests/utils/render";
-import UserList from "./UserList";
+import UserList from "../components/UserList";
 import { expect, it, describe } from "vitest";
 import "@testing-library/jest-dom/vitest";
 import { server } from "../../../../tests/mocks/server";
