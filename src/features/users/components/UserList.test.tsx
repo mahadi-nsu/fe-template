@@ -1,10 +1,11 @@
 import { screen, waitFor } from "@testing-library/react";
 import { http, HttpResponse } from "msw";
-import { server } from "../../../../tests/mocks/server";
+
 import { renderWithProviders } from "../../../../tests/utils/render";
 import UserList from "./UserList";
 import { expect, it, describe } from "vitest";
 import "@testing-library/jest-dom/vitest";
+import { server } from "../../../../tests/mocks/server";
 
 describe("UserList", () => {
   it("renders users after loading", async () => {

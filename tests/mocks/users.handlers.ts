@@ -19,7 +19,7 @@ export const mockUsers = [
   },
 ];
 
-export const handlers = [
+export const usersHandlers = [
   http.get("https://jsonplaceholder.typicode.com/users", () => {
     return HttpResponse.json(mockUsers);
   }),
