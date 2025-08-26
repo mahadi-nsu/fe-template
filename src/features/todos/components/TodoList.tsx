@@ -12,7 +12,9 @@ const TodoList = () => {
     <Layout developerName="Mahadi" githubUsername="mahadi-nsu">
       <div>
         {data?.map((todo) => (
-          <div key={todo.id}>{todo.title}</div>
+          <div key={todo.id}>
+            {todo.title} <span>{todo.completed ? "✅" : "❌"}</span>
+          </div>
         ))}
       </div>
     </Layout>

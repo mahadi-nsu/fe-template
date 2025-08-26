@@ -1,4 +1,5 @@
 import Layout from "../../../components/common/Layout";
+import Card from "../../../components/ui/Card";
 import { useGetUsers } from "../api/useGetUsers";
 
 const UserList = () => {
@@ -10,14 +11,34 @@ const UserList = () => {
 
   return (
     <Layout developerName="Mahadi" githubUsername="mahadi-nsu">
-      <div>
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {data?.map((user) => (
-          <div key={user.id}>
-            <h3>{user.name}</h3>
-            <p>Username: {user.username}</p>
-            <p>Email: {user.email}</p>
-            <p>Company: {user.company.name}</p>
-          </div>
+          <Card
+            key={user.id}
+            title={user.name}
+            description={`@${user.username}`}
+          >
+            <div className="space-y-1 text-sm">
+              <p>
+                <span className="font-medium">Email:</span> {user.email}
+              </p>
+              <p>
+                <span className="font-medium">Company:</span>{" "}
+                {user.company.name}
+              </p>
+              <p>
+                <span className="font-medium">City:</span> {user.address.city}
+              </p>
+              <a
+                href={`http://${user.website}`}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-block mt-2 text-blue-600 hover:underline"
+              >
+                Website
+              </a>
+            </div>
+          </Card>
         ))}
       </div>
     </Layout>
