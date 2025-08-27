@@ -1,4 +1,4 @@
-import Layout from "../../../components/common/Layout";
+import Layout from "@/components/common/Layout";
 import { useGetTodos } from "../api/useGetTodos";
 import TodoCard from "./TodoCard";
 

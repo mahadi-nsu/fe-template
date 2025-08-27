@@ -1,6 +1,6 @@
-import Layout from "../../../components/common/Layout";
-import Card from "../../../components/ui/Card";
+import Layout from "@/components/common/Layout";
 import { useGetUsers } from "../api/useGetUsers";
+import Card from "@/components/ui/Card";
 
 const UserList = () => {
   const { data, error } = useGetUsers();
